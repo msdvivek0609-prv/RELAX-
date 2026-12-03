@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RELAX - Tamil Voice Chat</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#101020;
+color:white;
+}
+header{
+padding:22px;
+text-align:center;
+background:#191932;
+font-size:28px;
+font-weight:bold;
+color:#a78bfa;
+}
+.container{padding:20px}
+h2{text-align:center}
+.subtitle{text-align:center;color:#bbb}
+.card{
+background:#20203b;
+padding:18px;
+border-radius:15px;
+margin:15px 0;
+}
+button{
+width:100%;
+padding:15px;
+border:0;
+border-radius:10px;
+background:#8b5cf6;
+color:white;
+font-size:17px;
+margin-top:10px;
+}
+input{
+width:100%;
+padding:14px;
+margin:8px 0;
+border-radius:8px;
+border:0;
+font-size:16px;
+}
+.host{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+footer{
+text-align:center;
+padding:20px;
+color:#aaa;
+}
+</style>
+</head>
+<body>
+<header>💜 RELAX</header>
+<div class="container">
+<h2>வணக்கம் நண்பா!</h2>
+<p class="subtitle">Talk • Connect • Relax</p>
+
+<div class="card">
+<h3>👤 Join RELAX</h3>
+<input id="username" placeholder="உங்கள் பெயர்">
+<select id="gender" style="width:100%;padding:14px;border-radius:8px">
+<option value="">Gender தேர்வு செய்க</option>
+<option>Male</option>
+<option>Female</option>
+</select>
+<button onclick="register()">Get Started</button>
+<p id="welcome"></p>
+</div>
+
+<div class="card">
+<h3>🎙️ Voice Chat</h3>
+<p>நண்பர்களுடன் பேசுங்கள்!</p>
+<button onclick="alert('Voice chat will be added in the next version!')">Start Voice Chat</button>
+</div>
+
+<div class="card">
+<h3>🌟 Host Girls</h3>
+<p>Host profiles விரைவில் வரும்!</p>
+<button onclick="alert('Host feature coming soon!')">Explore Hosts</button>
+</div>
+</div>
+<footer>RELAX © 2026</footer>
+<script>
+function register(){
+let name=document.getElementById('username').value.trim();
+let gender=document.getElementById('gender').value;
+if(!name||!gender){
+alert('பெயர் மற்றும் Gender பதிவு செய்யவும்');
+return;
+}
+document.getElementById('welcome').innerText='Welcome to RELAX, '+name+'!';
+}
+</script>
+</body>
+</html>
